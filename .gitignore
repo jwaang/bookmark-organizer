@@ -1,0 +1,15 @@
+.env
+*.cache.json
+proposed_taxonomy.json
+taxonomy.json
+library.json
+bookmarks_organized.html
+report.md
+glance.md
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Personal bookmark exports (date-formatted, e.g. bookmarks_5_11_26.html)
+bookmarks_*_*_*.html
